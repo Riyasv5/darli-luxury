@@ -348,9 +348,27 @@ h3{font-size:1.4rem}
 .whatsapp-float:hover{transform:scale(1.1)}
 @keyframes pulse{0%,100%{box-shadow:0 10px 25px rgba(37,211,102,.45)}50%{box-shadow:0 10px 35px rgba(37,211,102,.8)}}
 
-/* ===== Pricing — Myanmar↔UAE ===== */
-#myanmar-uae{background:linear-gradient(180deg,var(--ivory),var(--cream))}
+/* ===== Job Package (split layout) ===== */
+.split-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.split-media{min-height:480px;border-radius:6px;background-size:cover;background-position:center;position:relative;box-shadow:0 25px 50px rgba(15,27,45,.25);overflow:hidden}
+.split-media::after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(15,27,45,.2),transparent 60%)}
+.split-badge{position:absolute;bottom:24px;left:24px;background:#fff;color:var(--navy);padding:14px 22px;border-radius:4px;font-size:.85rem;font-weight:600;letter-spacing:1px;display:flex;align-items:center;gap:10px;box-shadow:var(--shadow);border-left:3px solid var(--gold);z-index:1}
+.split-badge i{color:var(--gold-dark);font-size:1.2rem}
+
+.split-content{color:#e5e8ef}
+.job-price{padding:24px 28px;background:rgba(255,255,255,.04);border:1px solid rgba(184,137,58,.3);border-left:3px solid var(--gold);border-radius:4px;margin-bottom:30px;backdrop-filter:blur(8px)}
+.job-price .from{display:block;font-size:.74rem;letter-spacing:2.5px;text-transform:uppercase;color:rgba(255,255,255,.7);margin-bottom:4px}
+.job-price strong{display:block;font-family:'Cormorant Garamond',serif;font-size:2.8rem;color:#fff;font-weight:700;line-height:1.1}
+.job-price .aed{display:block;font-size:1rem;color:var(--gold-light);margin-top:4px;font-weight:500}
+.job-list{margin-bottom:30px}
+.job-list li{color:rgba(255,255,255,.85);padding:10px 0;border-bottom:1px dashed rgba(255,255,255,.08)}
+.job-list li:last-child{border-bottom:none}
+.job-list li i{color:var(--gold-light)}
+.job-cta{display:flex;gap:14px;flex-wrap:wrap}
+
+/* ===== Pricing — Visit Package ===== */
 .pricing-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;align-items:stretch}
+.pricing-grid-3{grid-template-columns:repeat(3,1fr);max-width:1100px;margin:0 auto}
 .pricing-card{position:relative;background:#fff;border:1px solid var(--line);border-radius:6px;padding:36px 28px 32px;display:flex;flex-direction:column;transition:.5s ease;overflow:hidden}
 .pricing-card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--gold),var(--gold-dark));transform:scaleX(0);transform-origin:left;transition:transform .5s ease}
 .pricing-card:hover{transform:translateY(-8px);box-shadow:var(--shadow);border-color:var(--gold)}
@@ -399,8 +417,9 @@ h3{font-size:1.4rem}
   .container{padding:0 20px}
   .grid-3{grid-template-columns:repeat(2,1fr)}
   .cat-grid{grid-template-columns:repeat(2,1fr)}
-  .pricing-grid{grid-template-columns:repeat(2,1fr)}
+  .pricing-grid,.pricing-grid-3{grid-template-columns:repeat(2,1fr)}
   .pricing-card.popular,.pricing-card.featured{transform:none}
+  .split-grid{gap:30px}
   .dest-grid{grid-template-columns:repeat(3,1fr);grid-auto-rows:170px}
   .about-grid,.contact-grid{grid-template-columns:1fr;gap:40px}
   .footer-grid{grid-template-columns:1fr 1fr;gap:34px}
@@ -453,7 +472,12 @@ h3{font-size:1.4rem}
   .section-head p{font-size:.95rem}
 
   /* Cards */
-  .grid-3,.cat-grid,.pricing-grid{grid-template-columns:1fr;gap:18px}
+  .grid-3,.cat-grid,.pricing-grid,.pricing-grid-3{grid-template-columns:1fr;gap:18px}
+  .split-grid{grid-template-columns:1fr;gap:30px}
+  .split-media{min-height:280px}
+  .job-price strong{font-size:2.2rem}
+  .job-cta{flex-direction:column}
+  .job-cta .btn{width:100%;justify-content:center}
   .pricing-card{padding:30px 24px 26px}
   .pricing-amount strong{font-size:2.1rem}
   .myanmar-note{flex-direction:column;gap:8px;padding:18px 20px}
