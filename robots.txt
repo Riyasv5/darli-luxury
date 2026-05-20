@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://darliluxurytravel.com/sitemap.xml
